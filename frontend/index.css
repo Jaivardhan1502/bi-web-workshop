@@ -20,3 +20,18 @@
     width: 70%;
 
 }
+
+#navbar{
+    border-style:solid;
+    text-align: center;
+    background-color:bisque;
+    margin-bottom: 5px;
+    padding: 10px;
+}
+
+#navbar a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin-right: 20px;
+}
